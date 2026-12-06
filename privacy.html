@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HemoLog — Privacy Policy / Politique de confidentialité</title>
+    <style>
+      :root {
+        --bg: #080d1a;
+        --card: #10182b;
+        --border: rgba(148, 163, 184, 0.22);
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --rose: #fb7185;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 2rem 1rem 4rem;
+      }
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 2rem;
+      }
+      h1,
+      h2,
+      h3 {
+        color: #ffffff;
+        line-height: 1.3;
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 1.75rem;
+      }
+      h2 {
+        margin-top: 2rem;
+        font-size: 1.2rem;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 0.4rem;
+      }
+      p,
+      li {
+        color: var(--text);
+        font-size: 0.96rem;
+      }
+      .muted {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      .pill {
+        display: inline-block;
+        padding: 0.25rem 0.7rem;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: rgba(45, 212, 191, 0.14);
+        color: var(--accent);
+        border: 1px solid rgba(45, 212, 191, 0.35);
+      }
+      .notice {
+        background: rgba(251, 113, 133, 0.1);
+        border: 1px solid rgba(251, 113, 133, 0.35);
+        border-radius: 14px;
+        padding: 1rem 1.1rem;
+        margin: 1.25rem 0;
+      }
+      a {
+        color: var(--accent);
+      }
+      .lang-nav {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.5rem;
+      }
+      .lang-nav a {
+        text-decoration: none;
+        padding: 0.4rem 0.85rem;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 2.5rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="pill">HemoLog • Privacy &amp; GDPR / RGPD</span>
+      <h1>Privacy Policy / Politique de confidentialité</h1>
+      <p class="muted">Last updated / Dernière mise à jour : 2026-12-06</p>
+
+      <div class="lang-nav">
+        <a href="#en">English</a>
+        <a href="#fr">Français</a>
+        <a href="account-deletion.html">Account &amp; Data Deletion</a>
+      </div>
+
+      <section id="en">
+        <h2>1. Data Controller &amp; Contact</h2>
+        <p>
+          <strong>HemoLog</strong> is published by an independent solo developer based in France.
+          For any privacy or GDPR question, please contact:
+          <strong>qdge5dt5@2bistudio.anonaddy.com</strong>.
+        </p>
+
+        <div class="notice">
+          <strong>Not a Medical Device:</strong> HemoLog is intended strictly for personal
+          tracking and record keeping. It does not provide medical advice, diagnosis, or
+          treatment recommendations. Always consult a qualified healthcare professional
+          regarding medical decisions.
+        </div>
+
+        <h2>2. Data Stored Locally vs. Optional Cloud Sync</h2>
+        <ul>
+          <li>
+            <strong>Local-Only Mode (Default):</strong> All records (phlebotomy sessions, blood
+            test values, prescriptions, schedules, arm photos, and lab PDFs) remain solely inside
+            your device's local database. No data is transmitted to external servers.
+          </li>
+          <li>
+            <strong>Optional Cloud Sync:</strong> If you choose to sign in with your email address
+            to sync across devices, your records and attached documents are stored in a
+            Supabase project hosted in the European Union.
+          </li>
+        </ul>
+
+        <h2>3. Categories of Data Processed</h2>
+        <ul>
+          <li><strong>Account identifier (Cloud mode only):</strong> Email address for passwordless OTP / magic-link sign-in.</li>
+          <li><strong>Personal health journal entries:</strong> Session dates, volumes, tolerances, vein site labels, blood pressure/pulse notes, biomarkers (ferritin, TSAT, hemoglobin, etc.), prescriptions, and schedules you enter.</li>
+          <li><strong>Uploaded documents &amp; photos (optional):</strong> Lab PDFs, prescription documents, and photos you explicitly attach.</li>
+          <li><strong>Optional bug/feedback submissions:</strong> Category, subject, message, and optional non-medical technical info (app version, platform, language, viewport) if you choose to submit feedback.</li>
+        </ul>
+        <p>
+          <strong>Zero Tracking / Zero Ads:</strong> HemoLog contains no third-party advertising
+          SDKs, no behavioral analytics, no GPS location collection, no contact-list access, and
+          never sells or shares your data with third parties.
+        </p>
+
+        <h2>4. Security Measures</h2>
+        <ul>
+          <li>All network communications use HTTPS / TLS encryption in transit.</li>
+          <li>Database tables enforce strict PostgreSQL Row-Level Security (<code>auth.uid() = user_id</code>).</li>
+          <li>Uploaded PDFs and photos are stored in a private storage bucket accessible only by your authenticated session.</li>
+          <li>Android OS device backups of app storage are disabled (<code>allowBackup="false"</code>).</li>
+        </ul>
+
+        <h2>5. Data Retention &amp; Deletion</h2>
+        <p>
+          Your data is retained only as long as you keep it. You can delete all local data or your
+          entire Cloud account and uploaded files at any time directly inside the app under
+          <strong>Settings → Privacy, Legal &amp; Data Deletion</strong>, or follow the
+          instructions at <a href="account-deletion.html">Account &amp; Data Deletion</a>.
+          Deleted Cloud accounts are removed immediately from active databases and storage
+          (automated infrastructure backups expire automatically per provider schedule).
+        </p>
+
+        <h2>6. Your Rights under GDPR (RGPD)</h2>
+        <p>
+          Under EU Regulation 2016/679 (GDPR), you have the right to access, rectify, export
+          (via in-app JSON, CSV, and PDF exports), and erase your data. You also have the right
+          to lodge a complaint with the French supervisory authority (<strong>CNIL</strong>,
+          <a href="https://www.cnil.fr" rel="noopener noreferrer">cnil.fr</a>).
+        </p>
+      </section>
+
+      <hr />
+
+      <section id="fr" lang="fr">
+        <h2>1. Responsable du traitement &amp; Contact</h2>
+        <p>
+          L'application <strong>HemoLog</strong> est éditée par un développeur indépendant basé en
+          France. Pour toute question relative à vos données personnelles ou au RGPD :
+          <strong>qdge5dt5@2bistudio.anonaddy.com</strong>.
+        </p>
+
+        <div class="notice">
+          <strong>Avertissement médical :</strong> HemoLog est un journal de suivi personnel et
+          d'archivage. Ce n'est pas un dispositif médical certifié et l'application ne fournit
+          aucun avis médical, diagnostic ou recommandation thérapeutique. Consultez toujours un
+          professionnel de santé qualifié pour toute décision médicale.
+        </div>
+
+        <h2>2. Stockage local par défaut &amp; Synchronisation Cloud optionnelle</h2>
+        <ul>
+          <li>
+            <strong>Mode local (par défaut) :</strong> toutes vos données (saignées, bilans
+            sanguins, ordonnances, planning, photos et PDF) restent exclusivement sur votre
+            appareil. Aucune donnée n'est envoyée sur un serveur.
+          </li>
+          <li>
+            <strong>Synchronisation Cloud (optionnelle) :</strong> si vous vous connectez avec
+            votre adresse e-mail pour synchroniser vos appareils, vos données et documents joints
+            sont hébergés sur un projet Supabase situé dans l'Union européenne.
+          </li>
+        </ul>
+
+        <h2>3. Données collectées</h2>
+        <ul>
+          <li><strong>Identifiant de compte (mode Cloud uniquement) :</strong> adresse e-mail utilisée pour la connexion sans mot de passe (code / lien magique).</li>
+          <li><strong>Journal de suivi saisi par l'utilisateur :</strong> dates et volumes de saignées, notes infirmières, biomarqueurs (ferritine, CST, hémoglobine, etc.), ordonnances et rendez-vous.</li>
+          <li><strong>Documents et photos importés (optionnels) :</strong> bilans PDF, ordonnances et photos que vous choisissez d'attacher.</li>
+          <li><strong>Signalement / avis volontaire :</strong> catégorie, sujet, message et informations techniques non médicales (version, plateforme, langue) si cochées volontairement.</li>
+        </ul>
+        <p>
+          <strong>Aucune publicité ni traceur :</strong> HemoLog n'intègre aucun SDK publicitaire,
+          aucun outil de suivi comportemental, n'accède ni à votre GPS ni à vos contacts, et ne
+          vend ni ne partage jamais vos données.
+        </p>
+
+        <h2>4. Sécurité</h2>
+        <ul>
+          <li>Chiffrement des communications en transit via HTTPS / TLS.</li>
+          <li>Isolation stricte par utilisateur dans la base de données (Row-Level Security <code>auth.uid() = user_id</code>).</li>
+          <li>Fichiers PDF et photos stockés dans un espace privé accessible uniquement par votre compte authentifié.</li>
+          <li>Sauvegarde automatique Android vers Google Drive désactivée (<code>allowBackup="false"</code>).</li>
+        </ul>
+
+        <h2>5. Conservation et suppression des données</h2>
+        <p>
+          Vos données sont conservées tant que vous utilisez l'application. Vous pouvez supprimer
+          l'intégralité de vos données locales ou votre compte Cloud et tous vos fichiers à tout
+          moment depuis <strong>Réglages → Confidentialité, mentions légales &amp; suppression</strong>,
+          ou consulter la page <a href="account-deletion.html">Suppression de compte et des données</a>.
+        </p>
+
+        <h2>6. Vos droits (RGPD)</h2>
+        <p>
+          Conformément au RGPD, vous disposez des droits d'accès, de rectification, de portabilité
+          (exports JSON, CSV et PDF intégrés) et d'effacement de vos données. Vous pouvez également
+          introduire une réclamation auprès de la <strong>CNIL</strong>
+          (<a href="https://www.cnil.fr" rel="noopener noreferrer">cnil.fr</a>).
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
